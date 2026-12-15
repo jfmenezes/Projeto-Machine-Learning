@@ -15,7 +15,7 @@ conda env create -f environment.yml
 Then open the notebook and run all cells.
 
 ## Group 34
-- José [surname]
-- [Colleague 2]
-- [Colleague 3]
-- [Colleague 4]
+- Gustavo Assunção
+- Inês Van Zeller
+- José Menezes
+- João Correia
